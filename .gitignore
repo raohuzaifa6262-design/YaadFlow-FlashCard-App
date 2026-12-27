@@ -1,0 +1,32 @@
+# Gradle & Build outputs
+.gradle/
+**/build/
+**/.kotlin/
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+
+# Local environment & Android Studio user files
+local.properties
+**/local.properties
+.idea/
+**/.idea/
+*.iml
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Secrets & signing keys
+*.jks
+*.keystore
+signing.properties
+google-services.json
+**/google-services.json
+.env
+*.env
+
+# OS files
+.DS_Store
+Thumbs.db
